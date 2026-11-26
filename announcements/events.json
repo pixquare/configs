@@ -20,15 +20,15 @@
     "actionUrl": "https://apps.apple.com/app/id1659428179"
   },
   {
-    "id": 64,
-    "title": "-- HALLOWEEN SALE - LAST CHANCE --",
-    "content": "\nUse code 'HALLOWEEN' to get 45% off.\nGet the full access while the discount lasts now!!!",
+    "id": 65,
+    "title": "-- BLACK FRIDAY DEAL --",
+    "content": "\nUse code 'BLACK-FRIDAY' to get 60% off.\nGet the full access while the discount lasts now!!!",
     "actionTitle": "Redeem now",
-    "imageUrl": "https://cdn-icons-png.flaticon.com/256/8819/8819106.png",
-    "actionUrl": "pixquare://app.pixquare.art/launch?ref=HALLOWEEN",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuvTTo3O_L1hiG3mJo6RsKW-hWWfAnJMxjXBq10y1dM-6qL2WPmZkKyhhC&s=10",
+    "actionUrl": "pixquare://app.pixquare.art/launch?ref=BLACK-FRIDAY",
     "audiences": [
       { "freeUsers": {} }
     ],
-    "validThrough": 1793491140
+    "validThrough": 1796083140
   }
 ]
