@@ -1,0 +1,9 @@
+{
+  "title": "What's new in v2.75.0",
+  "content": "Feature:\n- Warping transform mode\n\nEnhancements and fixes:\n- Improved rotsprite rotation\n- Added a trim option in canvas resize\n- Added canvas resize to the gesture pad, the joystick, and keyboard shortcuts\n- Canvas center is kept when flipping the canvas\n- Fixed incorrect perspective transform for the top-left corner\n- Fixed incorrect tile duplicate removal\n- Fixed some edge cases for blend mode calculations\n- Other minor enhancements and fixes",
+  "audiences": [
+    {
+      "all": {}
+    }
+  ]
+}
