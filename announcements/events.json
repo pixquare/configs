@@ -20,15 +20,14 @@
     "actionUrl": "https://apps.apple.com/app/id1659428179"
   },
   {
-    "id": 65,
-    "title": "-- BLACK FRIDAY DEAL --",
-    "content": "\nUse code 'BLACK-FRIDAY' to get 60% off.\nGet the full access while the discount lasts now!!!",
+    "id": 66,
+    "title": "-- CHRISTMAS DEAL --",
+    "content": "\nUse code 'CHRISTMAS' to get 45% OFF.\nGet the full access now while this discount lasts!!!",
     "actionTitle": "Redeem now",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuvTTo3O_L1hiG3mJo6RsKW-hWWfAnJMxjXBq10y1dM-6qL2WPmZkKyhhC&s=10",
-    "actionUrl": "pixquare://app.pixquare.art/launch?ref=BLACK-FRIDAY",
+    "actionUrl": "pixquare://app.pixquare.art/launch?ref=CHRISTMAS",
     "audiences": [
       { "freeUsers": {} }
     ],
-    "validThrough": 1796083140
+    "validThrough": 1798415940
   }
 ]
