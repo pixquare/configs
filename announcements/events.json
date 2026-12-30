@@ -20,14 +20,15 @@
     "actionUrl": "https://apps.apple.com/app/id1659428179"
   },
   {
-    "id": 67,
-    "title": "-- CHRISTMAS DEAL - LAST CHANCE --",
-    "content": "\nUse code 'CHRISTMAS' to get 45% OFF.\nGet the full access now while this discount lasts!!!",
+    "id": 68,
+    "title": "-- NEW YEAR DISCOUNT --",
+    "content": "\nUse code '2027' to get 45% OFF.\nGet the full access now while this discount lasts!!!",
+    "imageUrl": "https://img.magnific.com/free-vector/halftone-style-comic-sale-background-yellow-white-color_1017-59305.jpg?semt=ais_hybrid&w=740&q=80",
     "actionTitle": "Redeem now",
-    "actionUrl": "pixquare://app.pixquare.art/launch?ref=CHRISTMAS",
+    "actionUrl": "pixquare://app.pixquare.art/launch?ref=2027",
     "audiences": [
       { "freeUsers": {} }
     ],
-    "validThrough": 1798415940
+    "validThrough": 1798934340
   }
 ]
